@@ -35,8 +35,8 @@ dev = [
     "pytest<=9.2.0",
     "pytest-cov",
     "pytest-asyncio<=1.5.0",
-    "tox>=4.67.13",
-    "ruff>=0.17.5",
+    "tox>=4.67.21",
+    "ruff>=0.17.6",
     "pytest-mock>=3.17.0",
     "zapros<=0.27.0",
 ]
@@ -46,7 +46,7 @@ python-source = "python"
 module-name = "speedy._speedy"
 
 [tool.tox]
-requires = ["tox>=4.67.13", "tox-uv>=0.11.0"]
+requires = ["tox>=4.67.21", "tox-uv>=0.11.0"]
 env_list = ["3.13", "3.14", "3.15"]
 
 [tool.tox.env_run_base]
